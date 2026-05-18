@@ -1,0 +1,71 @@
+// 主题色变量
+:root {
+  --primary-color: #667eea;
+  --primary-light: #8fa1f0;
+  --primary-dark: #4c5ecf;
+  --gradient-start: #667eea;
+  --gradient-end: #764ba2;
+  --bg-color: #f0f2f5;
+  --card-bg: #ffffff;
+  --text-primary: #303133;
+  --text-regular: #606266;
+  --text-secondary: #909399;
+  --border-radius: 8px;
+  --border-radius-lg: 12px;
+}
+
+// Element Plus 主题覆盖
+:root {
+  --el-color-primary: #667eea;
+  --el-color-primary-light-3: #8fa1f0;
+  --el-color-primary-light-5: #b3bef5;
+  --el-color-primary-light-7: #d6defa;
+  --el-color-primary-light-9: #eef1fd;
+  --el-color-primary-dark-2: #4c5ecf;
+}
+
+// 全局滚动条美化
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #c0c4cc;
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+// 确保菜单折叠后无横向滚动条
+.el-menu--collapse {
+  width: 64px !important;
+
+  .el-menu-item {
+    display: flex;
+    justify-content: center;
+    padding: 0 !important;
+
+    .el-icon {
+      margin: 0;
+    }
+  }
+}
+
+// 响应式间距
+@media (max-width: 768px) {
+  .el-row {
+    row-gap: 0;
+  }
+
+  .page-container .page-card {
+    padding: 16px;
+  }
+
+  .page-container .page-header {
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+}
